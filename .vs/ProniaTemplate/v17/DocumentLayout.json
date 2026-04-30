@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\novbe 2\\source\\repos\\ProniaTemplate\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BBDCD371-39C5-4C89-9DF8-1A64E786F3D7}|ProniaTemplate.csproj|c:\\users\\novbe 2\\source\\repos\\proniatemplate\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBDCD371-39C5-4C89-9DF8-1A64E786F3D7}|ProniaTemplate.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBDCD371-39C5-4C89-9DF8-1A64E786F3D7}|ProniaTemplate.csproj|c:\\users\\novbe 2\\source\\repos\\proniatemplate\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBDCD371-39C5-4C89-9DF8-1A64E786F3D7}|ProniaTemplate.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBDCD371-39C5-4C89-9DF8-1A64E786F3D7}|ProniaTemplate.csproj|c:\\users\\novbe 2\\source\\repos\\proniatemplate\\models\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBDCD371-39C5-4C89-9DF8-1A64E786F3D7}|ProniaTemplate.csproj|solutionrelative:models\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBDCD371-39C5-4C89-9DF8-1A64E786F3D7}|ProniaTemplate.csproj|c:\\users\\novbe 2\\source\\repos\\proniatemplate\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBDCD371-39C5-4C89-9DF8-1A64E786F3D7}|ProniaTemplate.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBDCD371-39C5-4C89-9DF8-1A64E786F3D7}|ProniaTemplate.csproj|c:\\users\\novbe 2\\source\\repos\\proniatemplate\\models\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBDCD371-39C5-4C89-9DF8-1A64E786F3D7}|ProniaTemplate.csproj|solutionrelative:models\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBDCD371-39C5-4C89-9DF8-1A64E786F3D7}|ProniaTemplate.csproj|c:\\users\\novbe 2\\source\\repos\\proniatemplate\\models\\tags.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBDCD371-39C5-4C89-9DF8-1A64E786F3D7}|ProniaTemplate.csproj|solutionrelative:models\\tags.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBDCD371-39C5-4C89-9DF8-1A64E786F3D7}|ProniaTemplate.csproj|c:\\users\\novbe 2\\source\\repos\\proniatemplate\\dal\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBDCD371-39C5-4C89-9DF8-1A64E786F3D7}|ProniaTemplate.csproj|solutionrelative:dal\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBDCD371-39C5-4C89-9DF8-1A64E786F3D7}|ProniaTemplate.csproj|c:\\users\\novbe 2\\source\\repos\\proniatemplate\\models\\sliders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBDCD371-39C5-4C89-9DF8-1A64E786F3D7}|ProniaTemplate.csproj|solutionrelative:models\\sliders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBDCD371-39C5-4C89-9DF8-1A64E786F3D7}|ProniaTemplate.csproj|c:\\users\\novbe 2\\source\\repos\\proniatemplate\\migrations\\20260430140409_ilk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBDCD371-39C5-4C89-9DF8-1A64E786F3D7}|ProniaTemplate.csproj|solutionrelative:migrations\\20260430140409_ilk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBDCD371-39C5-4C89-9DF8-1A64E786F3D7}|ProniaTemplate.csproj|c:\\users\\novbe 2\\source\\repos\\proniatemplate\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBDCD371-39C5-4C89-9DF8-1A64E786F3D7}|ProniaTemplate.csproj|solutionrelative:migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Image.cs",
+              "DocumentMoniker": "C:\\Users\\novbe 2\\source\\repos\\ProniaTemplate\\Models\\Image.cs",
+              "RelativeDocumentMoniker": "Models\\Image.cs",
+              "ToolTip": "C:\\Users\\novbe 2\\source\\repos\\ProniaTemplate\\Models\\Image.cs",
+              "RelativeToolTip": "Models\\Image.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T12:13:32.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\novbe 2\\source\\repos\\ProniaTemplate\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\novbe 2\\source\\repos\\ProniaTemplate\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAAC0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T10:35:59.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\novbe 2\\source\\repos\\ProniaTemplate\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\novbe 2\\source\\repos\\ProniaTemplate\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T11:44:04.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\novbe 2\\source\\repos\\ProniaTemplate\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "C:\\Users\\novbe 2\\source\\repos\\ProniaTemplate\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T12:53:52.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Tags.cs",
+              "DocumentMoniker": "C:\\Users\\novbe 2\\source\\repos\\ProniaTemplate\\Models\\Tags.cs",
+              "RelativeDocumentMoniker": "Models\\Tags.cs",
+              "ToolTip": "C:\\Users\\novbe 2\\source\\repos\\ProniaTemplate\\Models\\Tags.cs",
+              "RelativeToolTip": "Models\\Tags.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T12:51:05.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\novbe 2\\source\\repos\\ProniaTemplate\\Models\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Models\\Common\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\novbe 2\\source\\repos\\ProniaTemplate\\Models\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "Models\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T11:43:50.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\novbe 2\\source\\repos\\ProniaTemplate\\DAL\\Contexts\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DAL\\Contexts\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\novbe 2\\source\\repos\\ProniaTemplate\\DAL\\Contexts\\AppDbContext.cs",
+              "RelativeToolTip": "DAL\\Contexts\\AppDbContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T11:33:18.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Sliders.cs",
+              "DocumentMoniker": "C:\\Users\\novbe 2\\source\\repos\\ProniaTemplate\\Models\\Sliders.cs",
+              "RelativeDocumentMoniker": "Models\\Sliders.cs",
+              "ToolTip": "C:\\Users\\novbe 2\\source\\repos\\ProniaTemplate\\Models\\Sliders.cs",
+              "RelativeToolTip": "Models\\Sliders.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T12:13:51.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260430140409_ilk.cs",
+              "DocumentMoniker": "C:\\Users\\novbe 2\\source\\repos\\ProniaTemplate\\Migrations\\20260430140409_ilk.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260430140409_ilk.cs",
+              "ToolTip": "C:\\Users\\novbe 2\\source\\repos\\ProniaTemplate\\Migrations\\20260430140409_ilk.cs",
+              "RelativeToolTip": "Migrations\\20260430140409_ilk.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T14:04:10.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\novbe 2\\source\\repos\\ProniaTemplate\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\novbe 2\\source\\repos\\ProniaTemplate\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T14:44:19.907Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
